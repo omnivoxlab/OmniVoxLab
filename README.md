@@ -31,14 +31,14 @@
       <b>Main Studio Window (9 UI Languages + MO2 Auto-Detect)</b>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/e0571e20-a575-4c5b-9b84-32a5d4b5122e" alt="MO2 Modlist Scanner" /><br/>
-      <b>MO2 Modlist Localization &amp; Voice Scanner</b>
+      <img src="https://github.com/user-attachments/assets/40a84659-19d4-4ea9-b329-bcf23d3f4481" alt="Local AI Model Manager" /><br/>
+      <b>One-Click Local AI Model Manager (F5-TTS / XTTS v2 / Fish S2 Pro / LLM)</b>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/40a84659-19d4-4ea9-b329-bcf23d3f4481" alt="Local AI Model Manager" /><br/>
-      <b>One-Click Local AI Model Manager (F5-TTS / XTTS v2 / Fish S2 Pro / LLM)</b>
+      <img src="https://github.com/user-attachments/assets/e0571e20-a575-4c5b-9b84-32a5d4b5122e" alt="MO2 Modlist Scanner" /><br/>
+      <b>MO2 Modlist Localization &amp; Voice Scanner</b>
     </td>
     <td width="50%" align="center">
       <img src="https://github.com/user-attachments/assets/7f1e7211-b41c-4ed5-ae4c-d69b392831d3" alt="Character Voice Director Studio" /><br/>
