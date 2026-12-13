@@ -27,21 +27,21 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/cb7b7799-4000-4445-9ef1-9db61af6ce89" alt="Main Studio Window" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/2.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/2.PNG?raw=true" alt="Main Studio Window" /></a><br/>
       <b>Main Studio Window (9 UI Languages + MO2 Auto-Detect)</b>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/40a84659-19d4-4ea9-b329-bcf23d3f4481" alt="Local AI Model Manager" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/1.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/1.PNG?raw=true" alt="Local AI Model Manager" /></a><br/>
       <b>One-Click Local AI Model Manager (F5-TTS / XTTS v2 / Fish S2 Pro / LLM)</b>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/e0571e20-a575-4c5b-9b84-32a5d4b5122e" alt="MO2 Modlist Scanner" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/3.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/3.PNG?raw=true" alt="MO2 Modlist Scanner" /></a><br/>
       <b>MO2 Modlist Localization &amp; Voice Scanner</b>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/7f1e7211-b41c-4ed5-ae4c-d69b392831d3" alt="Character Voice Director Studio" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/5.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/5.PNG?raw=true" alt="Character Voice Director Studio" /></a><br/>
       <b>Character Voice Director Studio (10-Take Stack, Timing QA, Hotkeys)</b>
     </td>
   </tr>
@@ -55,21 +55,21 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/5dfdd886-1687-483f-8c39-5cf5384ed486" alt="Story, Quest & Dialogue Editor" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/4.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/4.PNG?raw=true" alt="Story, Quest & Dialogue Editor" /></a><br/>
       <b>Story, Quest &amp; Dialogue Editor (AI Gender Neutralization + Direct .ESP Patch)</b>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/b28c4fc4-2e78-414f-ae20-7db0b585d4df" alt="Dragonborn Voice Over Studio" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/6.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/6.PNG?raw=true" alt="Dragonborn Voice Over Studio" /></a><br/>
       <b>Dragonborn Voice Over Studio (DBVO 2.0 Native xxHash64)</b>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/8f83aa16-0d2a-487e-b569-339c883c158f" alt="MO2 Modlist Voice Editor" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/7.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/7.PNG?raw=true" alt="MO2 Modlist Voice Editor" /></a><br/>
       <b>MO2 Modlist Voice Editor (Batch DBVO Patching Across All Plugins)</b>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/817d026b-0efc-41d3-9889-1bca95c3edac" alt="Dragonborn Factory DBVO 2.0" /><br/>
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/8.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/en/8.PNG?raw=true" alt="Dragonborn Factory DBVO 2.0" /></a><br/>
       <b>Dragonborn Factory — Build Full DBVO 2.0 Voice Pack (7,708 AE + DLC Lines)</b>
     </td>
   </tr>
