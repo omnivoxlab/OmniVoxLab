@@ -1,3 +1,5 @@
+🌐 **Language:** **English** | [中文 (简体)](https://github.com/omnivoxlab/OmniVoxLab/blob/main/README_ZH.md) | [Русский](https://github.com/omnivoxlab/OmniVoxLab/blob/main/README_RU.md)
+
 # 🎙️ OmniVox Lab
 
 **Native C++ AI Localization & Voiceover Studio for Skyrim LE / SE / AE** *(and upcoming mod-friendly RPGs)*
