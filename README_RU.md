@@ -20,6 +20,65 @@
 
 ---
 
+### 📸 Скриншоты
+
+*(Нажмите на любой скриншот, чтобы открыть в полном размере)*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/2.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/2.PNG?raw=true" alt="Главное окно" /></a><br/>
+      <b>Главное окно студии (9 языков интерфейса + автопоиск MO2)</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/1.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/1.PNG?raw=true" alt="Менеджер моделей" /></a><br/>
+      <b>Менеджер локальных AI-моделей в один клик (F5-TTS / XTTS v2 / Fish S2 Pro / LLM)</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/3.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/3.PNG?raw=true" alt="Сканер MO2" /></a><br/>
+      <b>Сканер локализации и голосов сборки MO2</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/5.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/5.PNG?raw=true" alt="Режиссёрский пульт" /></a><br/>
+      <b>Режиссёрский пульт NPC (стек 10 дублей, контроль таймингов, горячие клавиши)</b>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📸 Ещё скриншоты — Редактор сюжета и полная студия DBVO 2.0 (Нажмите, чтобы раскрыть)</b></summary>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/4.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/4.PNG?raw=true" alt="Редактор квестов" /></a><br/>
+      <b>Редактор сюжета, квестов и диалогов (ИИ-нейтрализация пола + прошивка .ESP)</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/6.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/6.PNG?raw=true" alt="Студия DBVO" /></a><br/>
+      <b>Студия озвучки Довакина DBVO (нативный формат DBVO 2.0 xxHash64)</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/7.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/7.PNG?raw=true" alt="Редактор голоса сборки MO2" /></a><br/>
+      <b>Пакетный редактор DBVO для всей сборки MO2</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/8.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/ru/8.PNG?raw=true" alt="Фабрика DBVO 2.0" /></a><br/>
+      <b>Dragonborn Factory — сборка полного пака DBVO 2.0 (7 708 фраз AE + DLC)</b>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+---
+
 ### ✨ Ключевые возможности
 
 #### 🔧 Нативный бинарный движок (без Creation Kit)
