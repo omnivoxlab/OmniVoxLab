@@ -20,6 +20,71 @@
 
 ---
 
+### 📸 界面截图
+
+*（点击任意截图即可查看大图）*
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/2.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/2.PNG?raw=true" alt="主界面" /></a><br/>
+      <b>主工作台（9 国语言界面 + MO2 自动识别）</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/1.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/1.PNG?raw=true" alt="本地模型管理器" /></a><br/>
+      <b>一键本地 AI 模型管理器（F5-TTS / XTTS v2 / Fish S2 Pro / LLM）</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/3.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/3.PNG?raw=true" alt="MO2 整合包扫描器" /></a><br/>
+      <b>MO2 整合包汉化与语音扫描器</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/5.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/5.PNG?raw=true" alt="角色配音导演控制台" /></a><br/>
+      <b>角色配音导演控制台（10 轨备选堆栈、时长质检、快捷键）</b>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/9.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/9.PNG?raw=true" alt="天际 AE 全语音配音工作室" /></a><br/>
+      <b>《上古卷轴5：天际 AE》原版全语音中文配音工作室（Direct-to-FUZ，主要 NPC 优先处理）</b>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📸 更多截图 — 剧情任务编辑器与完整 DBVO 2.0 套件（点击展开）</b></summary>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/4.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/4.PNG?raw=true" alt="剧情与任务编辑器" /></a><br/>
+      <b>剧情、任务与对话编辑器（AI 性别中立化润色 + 一键回写 .ESP）</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/6.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/6.PNG?raw=true" alt="DBVO 龙裔配音工作室" /></a><br/>
+      <b>Dragonborn Voice Over 工作室（DBVO 2.0 原生 xxHash64）</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/7.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/7.PNG?raw=true" alt="MO2 整合包语音编辑器" /></a><br/>
+      <b>MO2 整合包语音编辑器（跨插件批量 DBVO 补丁）</b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/8.PNG"><img src="https://github.com/omnivoxlab/OmniVoxLab/blob/main/zh/8.PNG?raw=true" alt="DBVO 2.0 语音包工厂" /></a><br/>
+      <b>Dragonborn Factory — 构建完整 DBVO 2.0 语音包（AE + DLC 共 7,708 句）</b>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+---
+
 ### ✨ 核心功能
 
 #### 🔧 原生二进制解析与写入引擎（无需 Creation Kit）
